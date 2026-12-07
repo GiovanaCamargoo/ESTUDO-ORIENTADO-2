@@ -39,4 +39,3 @@ Os modelos `.keras` (~98 MB cada) não estão no repositório.
 - Divisão por paciente, sem vazamento entre treino, validação e teste (verificado no manifest).
 - Épocas escolhidas pela perda de validação; limiares alternativos (Youden e sensibilidade mínima) escolhidos na validação, nunca no teste.
 - Treino com pré-processamento padrão da ResNet50 (`preprocess_input`); ao ler PNG de 16 bits, o Keras converte para 8 bits.
-- `2_treinamento/exploratorio/primeiro_teste_resnet50.py` é uma versão inicial de 1 época para validar o ambiente; o pipeline dos resultados é o notebook.
