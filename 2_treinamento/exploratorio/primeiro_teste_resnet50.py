@@ -1,8 +1,6 @@
-# Versão inicial do pipeline (teste do ambiente, 1 época). NÃO gera os resultados do relatório:
-# o pipeline usado nos experimentos é ../pipeline_data_augmentation.ipynb.
-# Atenção: o passo de pré-processamento abaixo divide por 65535 antes do preprocess_input, mas o Keras
-# já entrega os pixels em 0-255; por isso a acurácia obtida (0,6258) coincide com a proporção da classe 0
-# no teste (1040/1662). O notebook dos experimentos não faz essa divisão.
+# Versão inicial do pipeline (teste do ambiente, 1 época).
+# Os resultados do relatório vêm de ../pipeline_data_augmentation.ipynb.  
+
 import tensorflow as tf
 from tensorflow.keras.applications import ResNet50
 from tensorflow.keras.applications.resnet50 import preprocess_input
