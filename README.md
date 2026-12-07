@@ -12,7 +12,7 @@ ResNet50 pré-treinada na ImageNet (transfer learning, backbone congelado), quat
 | Class Weight | 0,841 | 0,797 | 0,772 | 0,883 | 0,784 | 0,901 |
 | Augmentation + Class Weight | 0,815 | 0,723 | 0,820 | 0,812 | 0,769 | 0,897 |
 
-Os intervalos de confiança de 95% (reamostrando pacientes) se sobrepõem entre os quatro experimentos; ver `3_avaliacao/resultados/metricas_teste_completas.csv` e o relatório.
+Os intervalos de confiança de 95% (reamostrando pacientes) se sobrepõem entre os quatro experimentos; ver `3_avaliacao/resultados/metricas_teste_completas.csv` e o relatório (enviado no Teams).
 
 ## Estrutura
 
