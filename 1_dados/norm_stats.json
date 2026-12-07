@@ -1,0 +1,11 @@
+{
+  "mean": 0.5015987458472185,
+  "std": 0.21955762608618762,
+  "patch_size": 256,
+  "clahe": true,
+  "clahe_clip": 2.0,
+  "clahe_tiles": [
+    8,
+    8
+  ]
+}
