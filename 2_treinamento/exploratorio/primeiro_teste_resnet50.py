@@ -9,21 +9,21 @@ from tensorflow.keras.models import Model
 from tensorflow.keras.optimizers import Adam
 
 
-# Caminhos no meu PC (Pode trocar para o de vocês)
+# Caminhos PC
 
 train_dir = r'C:\Users\Amanda\Desktop\patches\train'
 val_dir = r'C:\Users\Amanda\Desktop\patches\val'
 test_dir = r'C:\Users\Amanda\Desktop\patches\test'
 
-# Classes (Deixei 0 e 1: 0 é tecido normal e 1 é detectado microcalcificação)
+# Classes (0 é tecido normal e 1 é microcalcificação)
 classes = ['0', '1']
 n_classes = len(classes)
 
 
 # PARÂMETROS
-batch_size = 32 # Sugestão 
+batch_size = 32  
 IMG_SHAPE = 256 # As imagens vieram do INBreast
-epochs = 1 # Sugestão
+epochs = 1 
 
 
 # Leitura das pastas conforme download do banco
@@ -89,7 +89,7 @@ test_data_gen = test_ds.map(
     preprocess_16bit_for_resnet, num_parallel_calls=tf.data.AUTOTUNE
 ).prefetch(tf.data.AUTOTUNE)
 
-# MODELO BASE RESNET50 (Codigo antigo que usei para classificar imagem histologica)
+# MODELO BASE RESNET50
 base_model = ResNet50(
     input_shape=(IMG_SHAPE, IMG_SHAPE, 3),
     include_top=False,
@@ -110,7 +110,7 @@ predictions = Dense(n_classes, activation='softmax')(x)
 
 model_resnet = Model(inputs=inputs, outputs=predictions)
 
-# Compilação (sem class_weight, por enquanto, pq vai ter data augmentation)
+# Compilação
 model_resnet.compile(
     optimizer=Adam(learning_rate=1e-4),
     loss='sparse_categorical_crossentropy',
