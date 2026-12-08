@@ -1,0 +1,7 @@
+numpy
+pandas
+xlrd
+opencv-python-headless
+pydicom
+scikit-learn
+torch
