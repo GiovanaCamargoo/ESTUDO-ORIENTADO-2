@@ -1,0 +1,14 @@
+Imagens na planilha: 410 | DICOMs encontrados: 410
+Incluídas: 406 | Excluídas: 4
+
+Motivos de exclusão (uma imagem pode ter mais de um):
+  view_not_cc_mlo: 1  -> 50994300
+  roi_out_of_bounds: 3  -> 22670094, 22670620, 53587663
+
+Alertas (não excluem, revisar manualmente):
+  xml_calc_but_not_in_xls: 7  -> 24058686, 24058738, 24065380, 24065407, 24065434, 24065461, 50998634
+  mlo_without_pectoral_xml: 5  -> 20587492, 20587518, 50994137, 50999094, 53586361
+
+Pacientes (incluídas): 108
+Com anotação de calcificação no XML: 312
+Sem anotação de calcificação: 94
